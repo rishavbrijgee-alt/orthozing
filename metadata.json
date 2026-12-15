@@ -1,0 +1,8 @@
+{
+  "name": "OrthoZing – Ayurvedic Joint & Muscle Care",
+  "description": "Ayurvedic formulations for knee & joint care, cartilage health, uric acid balance, and everyday muscle comfort marketed by Brijgee Healthcare & Consumer Products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
